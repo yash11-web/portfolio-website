@@ -1,201 +1,506 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Yashwanth | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thota Yashwanth — Portfolio</title>
+  <meta name="description" content="Portfolio of Thota Yashwanth — Analyst at Deloitte USI, B.Tech CS (Minor in AI) graduate building Java microservices, RAG systems, and full-stack AI applications." />
+  <meta property="og:title" content="Thota Yashwanth — Software &amp; AI Portfolio" />
+  <meta property="og:description" content="Analyst at Deloitte USI | Epic Cogito &amp; Caboodle Certified | Java, Spring Boot, Python, RAG &amp; ML." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232563EB' stroke='%230E1726' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='30' fill='%23FFFFFF'%3ETY%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
-        integrity="sha512-p0XG8Lk93yxU6OuqcIb2u0j6jRZWq7MdGzI3MTmcdlSn0q60zOAl3UMjb7XyHghByrKBoVz1bz0zcJqKFPlz0w==" 
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('yash_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
-
-
 <body>
-  <div class="navbar">
-  <h1><span>@thota_yashwanth</span></h1>
-  
- 
-  <div class="menu-toggle" id="menuToggle">Menu ▾</div>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <ul id="navLinks">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#work">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</div>
+  <!-- Navbar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Thota Yashwanth home">
+        <span class="brand-mark">@</span><span class="brand-name">thota_yashwanth</span>
+      </a>
 
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
+      <div class="nav-actions">
+        <a href="resume/ThotaYashwanth_Resume_AI.pdf" target="_blank" rel="noopener" class="nav-resume-btn">Resume ↗</a>
 
-  <section id="home" class="section">
-    <div class="content">
-      <h2 class="intro">Hi, I am <span class="typing">Thota Yashwanth</span></h2>
-      <h3 class="role">AI & ML Enthusiast</h3>
-      <p class="description">Exploring the power of AI to solve real-world challenges.</p>
-      <div class="buttons">
-        <a href="resume/ThotaYashwanth_Resume_DL.pdf" class="btn" target="_blank">View Resume</a>
+        <button type="button" class="icon-btn cmd-trigger" id="cmdTrigger" aria-label="Open quick command palette" title="Quick jump (Ctrl+K)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="kbd-hint">Search</span>
+        </button>
+
+        <button type="button" class="icon-btn theme-btn" id="themeToggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="sun-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="menu-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="menu-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
       </div>
-    </div>
-  </section>
+    </nav>
+  </header>
 
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero container">
+      <div class="hero-copy reveal">
+        <span class="eyebrow-tag tilt-left">Analyst @ Deloitte USI · Bengaluru</span>
 
-  <section id="about" class="section">
-    <div class="content">
-      <h2 class="title">About Me</h2>
-      <p>
-        I’m Thota Yashwanth, a Computer Science graduate with a strong interest in Software Development, Artificial Intelligence, and Machine Learning. I enjoy solving real-world problems using technology and building practical, user-focused solutions. I have hands-on experience with Java, Spring Boot, Microservices, Python, AI/ML technologies, MySQL, Git, and Docker. I’m a quick learner, curious by nature, and enjoy collaborating with others to develop clean and efficient solutions. My goal is to grow as a well-rounded software engineer, continuously learn new technologies, and contribute to impactful and innovative projects in the industry.
-      </p>
-    </div>
-  </section>
+        <h1 class="hero-title">
+          Thota<br />
+          <span class="accent-word">Yashwanth</span>
+        </h1>
 
- 
-  <section id="skills" class="section">
-  <div class="content">
-    <h2 class="title">Skills</h2>
-   <p><strong>Languages:</strong> Python, Java, HTML, CSS, JavaScript</p>
-<p><strong>Web & Backend:</strong> Spring, Spring Boot, Spring MVC, Node.js, Express, REST APIs</p>
-<p><strong>Microservices & Cloud:</strong> Microservices, Spring Cloud, Eureka, OpenFeign, Microsoft Azure</p>
-<p><strong>Machine Learning & AI:</strong> Pandas, NumPy, Scikit-learn, TensorFlow, Keras, Hugging Face Transformers</p>
-<p><strong>Tools & Databases:</strong>GitHub, Docker, MySQL, Supabase, Streamlit</p>
-<p><strong>Core Concepts:</strong> OOP, Database Management, Machine Learning,Artificial Intelligence</p>
-  </div>
-</section>
+        <p class="hand-note hero-note">building practical AI, clean backends, and healthcare data solutions.</p>
 
+        <p class="hero-sub">
+          Computer Science graduate (Minor in AI) working at <strong>Deloitte USI</strong> on Epic healthcare solutions, with hands-on experience in <strong>Java Full Stack</strong>, <strong>RAG pipelines</strong>, and <strong>Machine Learning</strong>.
+        </p>
 
-  
-  <section id="work" class="section">
-    <div class="content">
-      <h2 class="title">Projects</h2>
-      <div class="work-item">
-  <h3>AI Resume Analyzer</h3>
-  <p>
-  A full-stack web application that allows users to upload resumes and compare them against job descriptions. 
-  The app analyzes the content using AI to identify missing and matching keywords, calculates a relevance score, 
-  and provides actionable suggestions to improve resume quality. It is designed to help candidates tailor their 
-  resumes for higher chances of shortlisting and passing Applicant Tracking Systems (ATS).
-</p>
-<p class="tech-stack">
-  Tech Stack: Node.js, Express, Supabase, Google Gemini AI, HTML, CSS, JavaScript, Render
-</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            Explore Projects
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="resume/ThotaYashwanth_Resume_AI.pdf" class="btn btn-secondary" target="_blank" rel="noopener">
+            View Resume
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>
+          </a>
+        </div>
 
-
-  <!-- Links Section -->
-  <a href="https://github.com/yash11-web/AI-Resume-Analyzer" 
-     class="project-link" target="_blank">
-     <i class="fab fa-github"></i> GitHub
-  </a>
-
-  <a href="https://ai-resume-analyzer-vpt9.onrender.com" 
-     class="project-link" target="_blank">
-     <i class="fas fa-external-link-alt"></i> Live Demo
-  </a>
-</div>
-<div class="work-item">
-        <h3>AskMyFile</h3>
-        <p>AskMyFile is an advanced file-based Retrieval-Augmented Generation (RAG) chatbot built with Streamlit and powered by Google Gemini API. Users can upload a wide range of documents, including PDFs, Word documents, CSVs, Excel sheets, PowerPoint presentations, JSON files, and plain text files. The app automatically extracts the content from the uploaded files, splits it into meaningful chunks, and creates a FAISS vector store using Hugging Face embeddings to enable efficient semantic search.</p>
-
-<p>Once the vector store is created, users can ask natural language questions about the content of their documents. The chatbot leverages the Gemini LLM to provide accurate and context-aware answers by retrieving relevant sections from the uploaded files. AskMyFile is designed for ease of use, allowing users to preview the extracted content, ask queries interactively, and view the source content used for generating answers.</p>
-
-<p class="tech-stack">Tech Stack: Python, Streamlit, LangChain, FAISS, Hugging Face, Google Gemini API</p>
-<!-- Links Section -->
-  <a href="https://github.com/yash11-web/AskMyFile_ChatBot.git" 
-     class="project-link" target="_blank">
-     <i class="fab fa-github"></i> GitHub
-  </a>
-
-  <a href="https://askmyfilechatbot-yash.streamlit.app" 
-     class="project-link" target="_blank">
-     <i class="fas fa-external-link-alt"></i> Live Demo
-  </a>
-        
-      </div>
-      <div class="work-item">
-  <h3>Smart Meeting Participant Recommender System</h3>
-  <p>
-    Developed an recommendation engine to suggest the most relevant meeting attendees based on their skills, roles, departments, and seniority.
-    Leveraged NLTK and TF-IDF vectorization to match meeting descriptions with participant profiles, providing clear decision reasoning for every recommendation.
-    Built and deployed an interactive Streamlit web application that generates real-time recommendations with transparent match explanations.
-  </p>
-  <p class="tech-stack">Tech Stack: Python, scikit-learn, NLTK, Streamlit</p>
-  <a href="https://github.com/yash11-web/Smart-Meeting-Participant-Recommender-System.git" class="project-link" target="_blank">View on GitHub</a>
-</div>
-
-      <div class="work-item">
-        <h3>Forest Fire Detection using CNN</h3>
-        <p>Built a CNN-based image classification model to automatically detect forest fires from images. Implemented
-data preprocessing, augmentation, and evaluation using metrics like precision, recall, and F1-score. Deployed
-the model with a Gradio web interface for real-time image prediction.</p>
-        <p class="tech-stack">Tech Stack: Python, TensorFlow, OpenCV, Gradio</p>
-        <a href="https://github.com/yash11-web/ForestFireDetection_DL.git" class="project-link" target="_blank">View on GitHub</a>
-        
+        <ul class="hero-facts" aria-label="Highlights">
+          <li><span class="fact-chip chip-ice">Epic Cogito &amp; Caboodle</span></li>
+          <li><span class="fact-chip chip-mint">B.Tech CS · Minor AI</span></li>
+          <li><span class="fact-chip chip-sky">CGPA 9.0 / 10</span></li>
+        </ul>
       </div>
 
-      
+      <!-- Browser Window Showcase -->
+      <div class="hero-showcase reveal">
+        <div class="window-frame">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot dot-sky"></span>
+              <span class="dot dot-mint"></span>
+              <span class="dot dot-light"></span>
+            </div>
+            <span class="window-title">yashwanth · projects</span>
+            <span class="window-meta">preview</span>
+          </div>
 
-      <div class="work-item">
-        <h3>Data Visualization Assistant</h3>
-        <p>Visualizer AI is an intelligent data visualization tool that allows users to generate insightful plots using natural
-language commands. Built with Streamlit, it uses a locally hosted LLaMA model to
-understand user queries and convert them into Python code using Matplotlib, Seaborn for interactive plots. This
-tool bridges the gap between non-technical users and complex data visualizations without writing code.</p>
-        <p class="tech-stack">Tech Stack: Python, Matplotlib, Seaborn, Streamlit</p>
-        <a href="https://github.com/yash11-web/Data_Visualization_Assistant.git" class="project-link" target="_blank">View on GitHub</a>
+          <div class="window-body">
+            <p class="window-kicker">CLICK ANY PROJECT TO INSPECT</p>
+
+            <div class="showcase-grid">
+              <button type="button" class="showcase-tile tile-teal" data-open-project="askmyfile">
+                <div class="tile-visual">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+                </div>
+                <div class="tile-foot">
+                  <strong>AskMyFile</strong>
+                  <span class="mini-badge">LIVE</span>
+                </div>
+              </button>
+
+              <button type="button" class="showcase-tile tile-ice" data-open-project="resume-analyzer">
+                <div class="tile-visual">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg>
+                </div>
+                <div class="tile-foot">
+                  <strong>Resume AI</strong>
+                  <span class="mini-badge">LIVE</span>
+                </div>
+              </button>
+
+              <button type="button" class="showcase-tile tile-sky" data-open-project="forest-fire">
+                <div class="tile-visual">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4-2.5 6-6.5 6-10 0-2.5-1-5-3-7 0 2-1 3-2 3 0-3-1-5-3-6 0 4-4 6-4 10 0 3.5 2 7.5 6 10z"/></svg>
+                </div>
+                <div class="tile-foot">
+                  <strong>Fire CNN</strong>
+                  <span class="mini-badge">CNN</span>
+                </div>
+              </button>
+
+              <button type="button" class="showcase-tile tile-wide tile-slate" data-open-project="fintrack">
+                <div class="tile-visual-row">
+                  <div class="mini-bars" aria-hidden="true">
+                    <span style="height:45%"></span>
+                    <span style="height:82%"></span>
+                    <span style="height:60%"></span>
+                    <span style="height:94%"></span>
+                    <span style="height:55%"></span>
+                  </div>
+                  <div class="tile-copy">
+                    <span class="tile-label">SPRING CLOUD</span>
+                    <strong>FinTrack Expense Platform</strong>
+                  </div>
+                </div>
+                <div class="tile-foot">
+                  <span>Microservices · JWT · MySQL</span>
+                  <span class="mini-badge">JAVA</span>
+                </div>
+              </button>
+
+              <button type="button" class="showcase-tile tile-dark" data-open-project="viz-assistant">
+                <div class="tile-visual play-visual">
+                  <span class="play-ring">▶</span>
+                </div>
+                <div class="tile-foot dark-foot">
+                  <strong>Viz AI</strong>
+                  <span class="mini-badge light-badge">LLaMA</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="hand-note showcase-caption">source code &amp; live demos included ↑</p>
       </div>
-      
-
-
     </section>
+
+    <!-- Tilted Scrolling Marquee Ribbon -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>★ JAVA &amp; SPRING BOOT</span>
+        <span>· PYTHON &amp; TENSORFLOW</span>
+        <span>· RAG &amp; FAISS</span>
+        <span>· GOOGLE GEMINI API</span>
+        <span>· MICROSERVICES &amp; REST</span>
+        <span>· EPIC COGITO &amp; CABOODLE</span>
+        <span>· MYSQL &amp; SUPABASE</span>
+        <span>· AZURE &amp; DOCKER</span>
+        <span>★ JAVA &amp; SPRING BOOT</span>
+        <span>· PYTHON &amp; TENSORFLOW</span>
+        <span>· RAG &amp; FAISS</span>
+        <span>· GOOGLE GEMINI API</span>
+        <span>· MICROSERVICES &amp; REST</span>
+        <span>· EPIC COGITO &amp; CABOODLE</span>
+        <span>· MYSQL &amp; SUPABASE</span>
+        <span>· AZURE &amp; DOCKER</span>
+      </div>
     </div>
- 
-<div class="toggle-wrapper" title="Toggle Dark/Light Mode">
-  <label class="theme-switch">
-    <input type="checkbox" id="modeToggle">
-    <span class="slider"></span>
-  </label>
-</div>
 
+    <!-- About Me -->
+    <section id="about" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow-tag chip-sky tilt-right">01 · About Me</span>
+        <h2 class="section-title">Software engineer with an AI/ML core.</h2>
+      </div>
 
- 
-<section id="contact" class="section">
-  <div class="content">
-    <h2 class="title">Contact</h2>
-    <p>📧yashwanth.thota1@gmail.com</p>
-    <p>🔗 
-      <a href="https://github.com/yash11-web" target="_blank">GitHub</a> | 
-      <a href="https://linkedin.com/in/thotayashwanth1" target="_blank">LinkedIn</a>
-    </p>
+      <div class="about-grid">
+        <article class="card about-main reveal">
+          <p>
+            I’m <strong>Thota Yashwanth</strong>, based in Bengaluru, India, currently working as an <strong>Analyst at Deloitte USI</strong>. After starting out in <strong>Java Full Stack</strong> development (Spring Boot, Microservices, REST APIs), I transitioned to a healthcare project built on <strong>Epic Software</strong> and earned certifications in <strong>Cogito</strong> and <strong>Caboodle</strong>.
+          </p>
+          <p>
+            I graduated from <strong>Alliance University</strong> with a B.Tech in Computer Science and a Minor in Artificial Intelligence (<strong>9.0/10 CGPA</strong>). Outside work, I enjoy building practical AI/ML and software tools — from document RAG chatbots to microservices platforms.
+          </p>
+          <div class="about-actions">
+            <a href="resume/ThotaYashwanth_Resume_AI.pdf" target="_blank" rel="noopener" class="mini-link-btn">View Resume (PDF) ↗</a>
+          </div>
+        </article>
+
+        <div class="about-side reveal">
+          <article class="card info-card">
+            <div class="info-head">
+              <span class="info-tag chip-ice">Education</span>
+              <span class="info-year">2022 – 2026</span>
+            </div>
+            <h3>Alliance University</h3>
+            <p class="info-sub">B.Tech in Computer Science · Minor in AI</p>
+            <p class="info-meta">Bengaluru, Karnataka · <strong>CGPA: 9.0 / 10</strong></p>
+          </article>
+
+          <article class="card info-card">
+            <div class="info-head">
+              <span class="info-tag chip-mint">Hackathons</span>
+            </div>
+            <ul class="clean-list">
+              <li><strong>Finalist</strong> — Proglint’s Computer Vision 2K23 National Hackathon</li>
+              <li><strong>Participant</strong> — Flipkart Grid 5.0</li>
+              <li><strong>Participant</strong> — Amazon ML Challenge 2024</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- Clean Minimal GitHub Profile Card -->
+      <div class="github-strip card reveal">
+        <div class="gh-title-group">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          <div>
+            <strong>github.com/yash11-web</strong>
+            <span class="gh-sub">Explore my source code, experiments, and repositories</span>
+          </div>
+        </div>
+        <a href="https://github.com/yash11-web" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- Skills Section (Simple, Focused, High-Signal) -->
+    <section id="skills" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow-tag chip-mint tilt-left">02 · Key Skills</span>
+        <h2 class="section-title">Core stack I work with.</h2>
+      </div>
+
+      <div class="card skills-simple reveal">
+        <div class="chip-wrap">
+          <span class="skill-chip chip-ice">Java</span>
+          <span class="skill-chip chip-ice">Python</span>
+          <span class="skill-chip chip-sky">Spring Boot</span>
+          <span class="skill-chip chip-sky">Microservices</span>
+          <span class="skill-chip chip-sky">REST APIs</span>
+          <span class="skill-chip chip-mint">RAG</span>
+          <span class="skill-chip chip-mint">TensorFlow</span>
+          <span class="skill-chip chip-mint">Keras</span>
+          <span class="skill-chip chip-mint">FAISS</span>
+          <span class="skill-chip chip-mint">Google Gemini API</span>
+          <span class="skill-chip chip-teal">Node.js</span>
+          <span class="skill-chip chip-teal">MySQL</span>
+          <span class="skill-chip chip-teal">Supabase</span>
+          <span class="skill-chip chip-slate">Microsoft Azure</span>
+          <span class="skill-chip chip-slate">Docker</span>
+          <span class="skill-chip chip-slate">Epic Cogito &amp; Caboodle</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Simple, No Category Filters) -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow-tag chip-ice tilt-right">03 · Projects</span>
+        <h2 class="section-title">Selected work.</h2>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow-tag chip-sky tilt-left">04 · Experience</span>
+        <h2 class="section-title">Work experience.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item card reveal">
+          <div class="timeline-date">
+            <span class="date-badge chip-mint">July 2026 – Present</span>
+            <span class="role-type">Bengaluru, India</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Analyst</h3>
+            <p class="org-name">Deloitte USI</p>
+            <ul class="bullet-list">
+              <li>Working on a healthcare analytics project utilizing <strong>Epic Software</strong>, certified in <strong>Cogito</strong> and <strong>Caboodle</strong>.</li>
+              <li>Initially worked on <strong>Java Full Stack</strong> solutions using Java, Spring Boot, Spring MVC, Microservices, HTML, CSS, and JavaScript.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow-tag chip-teal tilt-right">05 · Certifications</span>
+        <h2 class="section-title">Credentials &amp; certifications.</h2>
+      </div>
+
+      <div class="certs-grid">
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-sky">Epic Systems</span>
+          <h3>Epic Cogito Certified</h3>
+          <p class="cert-note">Healthcare reporting &amp; analytics</p>
+        </article>
+
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-sky">Epic Systems</span>
+          <h3>Epic Caboodle Certified</h3>
+          <p class="cert-note">Enterprise healthcare data warehouse</p>
+        </article>
+
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-ice">Microsoft</span>
+          <h3>Microsoft Certified: Azure AI Fundamentals</h3>
+          <a href="https://learn.microsoft.com/api/credentials/share/en-us/THOTAYASHWANTH-8696/51098D1134A2E61A?sharingId=E440D4C8144AB1FC" target="_blank" rel="noopener" class="cert-link">View Credential ↗</a>
+        </article>
+
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-mint">CertNexus</span>
+          <h3>CertNexus Certified AI Practitioner</h3>
+          <a href="https://coursera.org/share/4ac3556179395d8199d4c9c5e913c851" target="_blank" rel="noopener" class="cert-link">View Credential ↗</a>
+        </article>
+
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-teal">IBM · Coursera</span>
+          <h3>Machine Learning with Python</h3>
+          <a href="https://coursera.org/share/d51fa1572b50894340e006905c2a41a0" target="_blank" rel="noopener" class="cert-link">View Credential ↗</a>
+        </article>
+
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-ice">Coursera</span>
+          <h3>Advanced Prompt Engineering for Everyone</h3>
+          <a href="https://coursera.org/share/0b5e022194b9326afd3609d4b41547a5" target="_blank" rel="noopener" class="cert-link">View Credential ↗</a>
+        </article>
+
+        <article class="card cert-card reveal">
+          <span class="cert-issuer chip-slate">Coursera</span>
+          <h3>Cloud Fundamentals</h3>
+          <a href="https://coursera.org/share/f0c6defa2f3cf1d11912343eaa76f68d" target="_blank" rel="noopener" class="cert-link">View Credential ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-layout">
+        <div class="contact-left reveal">
+          <span class="eyebrow-tag chip-mint tilt-left">06 · Contact</span>
+          <h2 class="section-title">Let’s connect.</h2>
+          <p class="hand-note contact-note">feel free to reach out for collaborations or a quick chat.</p>
+
+          <div class="contact-cards">
+            <button type="button" class="card contact-tile copy-email-btn" data-email="yashwanth.thota1@gmail.com">
+              <div class="ct-icon chip-ice">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="ct-info">
+                <span class="ct-label">Email (click to copy)</span>
+                <strong>yashwanth.thota1@gmail.com</strong>
+              </div>
+              <span class="ct-action" id="copyLabel">COPY</span>
+            </button>
+
+            <a href="https://github.com/yash11-web" target="_blank" rel="noopener" class="card contact-tile">
+              <div class="ct-icon chip-slate">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </div>
+              <div class="ct-info">
+                <span class="ct-label">GitHub</span>
+                <strong>@yash11-web</strong>
+              </div>
+              <span class="ct-action">↗</span>
+            </a>
+
+            <a href="https://linkedin.com/in/thotayashwanth1" target="_blank" rel="noopener" class="card contact-tile">
+              <div class="ct-icon chip-sky">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="ct-info">
+                <span class="ct-label">LinkedIn</span>
+                <strong>in/thotayashwanth1</strong>
+              </div>
+              <span class="ct-action">↗</span>
+            </a>
+
+            <a href="resume/ThotaYashwanth_Resume_AI.pdf" target="_blank" rel="noopener" class="card contact-tile">
+              <div class="ct-icon chip-mint">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg>
+              </div>
+              <div class="ct-info">
+                <span class="ct-label">Resume</span>
+                <strong>View PDF Resume</strong>
+              </div>
+              <span class="ct-action">OPEN ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="card contact-form reveal" id="contactForm">
+          <h3>Send a quick note</h3>
+          <p class="form-sub">Opens your email app pre-filled.</p>
+
+          <label class="field">
+            <span>Your Name</span>
+            <input type="text" id="senderName" name="name" placeholder="Your name" required />
+          </label>
+
+          <label class="field">
+            <span>Your Email</span>
+            <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+          </label>
+
+          <label class="field">
+            <span>Message</span>
+            <textarea id="senderMsg" name="message" rows="4" placeholder="Hi Yashwanth, ..." required></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary full-btn">Draft Email ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Thota Yashwanth</strong> · Bengaluru, India</p>
+      <div class="footer-links">
+        <a href="resume/ThotaYashwanth_Resume_AI.pdf" target="_blank" rel="noopener">Resume ↗</a>
+        <a href="#home">Back to top ↑</a>
+        <button type="button" class="text-btn" id="footerCmd">Ctrl+K</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case-Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card window-frame">
+      <div class="window-bar">
+        <div class="window-dots" aria-hidden="true">
+          <span class="dot dot-sky"></span>
+          <span class="dot dot-mint"></span>
+          <span class="dot dot-light"></span>
+        </div>
+        <span class="window-title" id="modalWindowLabel">project · details</span>
+        <button type="button" class="modal-close" id="closeModal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
   </div>
-</section>
 
+  <!-- Ctrl+K Quick Command Palette -->
+  <div class="modal-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-label="Quick command palette" hidden>
+    <div class="cmd-card">
+      <div class="cmd-input-row">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdInput" placeholder="Jump to section, open project, view resume..." autocomplete="off" />
+        <button type="button" class="cmd-esc" id="closeCmd">ESC</button>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
 
-<script>
-  const toggle = document.getElementById('modeToggle');
-  const body = document.body;
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  
-  if (localStorage.getItem('theme') === 'light') {
-    body.classList.add('light-mode');
-    toggle.checked = true;
-  }
-
-  toggle.addEventListener('change', () => {
-    body.classList.toggle('light-mode');
-    localStorage.setItem('theme', body.classList.contains('light-mode') ? 'light' : 'dark');
-  });
-</script>
-<script>
-  const menuToggle = document.getElementById('menuToggle');
-  const navLinks = document.getElementById('navLinks');
-
-  menuToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
-    menuToggle.textContent = navLinks.classList.contains('active') ? 'Menu ▴' : 'Menu ▾';
-  });
-</script>
-
-  
+  <script src="script.js"></script>
 </body>
 </html>
