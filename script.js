@@ -19,9 +19,25 @@ const PROJECTS = [
       'Displays grounded answers with relevant source references.'
     ]
   },
+   {
+    id: 'preplab',
+    num: '02', 
+    title: 'PrepLabAI',
+    shortDesc:
+      'Full-stack AI mock interview platform and ATS resume scanner featuring voice-enabled interviews, multi-model Gemini routing, and structured scoring with token-efficient context management.',
+    bannerClass: 'chip-sky', 
+    tech: ['React', 'TypeScript', 'Vite', 'Node.js', 'Web Speech API', 'Google Gemini API'],
+    github: 'https://github.com/yash11-web/PrepLabAI.git',
+    demo: 'https://preplabai.onrender.com',
+    highlights: [
+      'Built an ATS resume scanner with structured JSON scoring and actionable improvement feedback.',
+      'Implemented voice-enabled mock interviews (Speech-to-Text & Text-to-Speech).',
+      'Engineered multi-model Gemini routing, and cost-efficient deployment on Render.'
+    ]
+  },
   {
     id: 'resume-analyzer',
-    num: '02',
+    num: '03',
     title: 'AI Resume Analyzer',
     shortDesc:
       'Full-stack web app that analyzes resumes against job descriptions using Google Gemini AI to surface missing keywords, relevance scores, and ATS improvement suggestions.',
@@ -37,7 +53,7 @@ const PROJECTS = [
   },
   {
     id: 'fintrack',
-    num: '03',
+    num: '04',
     title: 'FinTrack',
     shortDesc:
       'Microservices-based expense management platform built with Spring Boot, Spring Cloud (Eureka, API Gateway, OpenFeign), JWT security, and an interactive Chart.js dashboard.',
@@ -53,7 +69,7 @@ const PROJECTS = [
   },
   {
     id: 'forest-fire',
-    num: '04',
+    num: '05',
     title: 'Forest Fire Detection',
     shortDesc:
       'CNN-based wildfire detection model built with TensorFlow and Keras for early identification, evaluated on precision and F1-score, deployed with a real-time Gradio UI.',
@@ -69,7 +85,7 @@ const PROJECTS = [
   },
   {
     id: 'meeting-rec',
-    num: '05',
+    num: '06',
     title: 'Smart Meeting Participant Recommender',
     shortDesc:
       'Recommendation engine matching meeting agendas with relevant attendees based on skills, roles, departments, and seniority using NLTK and TF-IDF vectorization.',
@@ -85,7 +101,7 @@ const PROJECTS = [
   },
   {
     id: 'viz-assistant',
-    num: '06',
+    num: '07',
     title: 'Data Visualization Assistant',
     shortDesc:
       'Natural-language plotting assistant powered by a locally hosted LLaMA model that turns plain-English requests into Matplotlib and Seaborn charts.',
