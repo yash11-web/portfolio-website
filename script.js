@@ -19,20 +19,20 @@ const PROJECTS = [
       'Displays grounded answers with relevant source references.'
     ]
   },
-   {
+    {
     id: 'preplab',
-    num: '02', 
+    num: '02',
     title: 'PrepLabAI',
     shortDesc:
-      'Full-stack AI mock interview platform and ATS resume scanner featuring voice-enabled interviews, multi-model Gemini routing, and structured scoring with token-efficient context management.',
-    bannerClass: 'chip-sky', 
-    tech: ['React', 'TypeScript', 'Vite', 'Node.js', 'Web Speech API', 'Google Gemini API'],
+      'Built to help job seekers practice realistic interviews and fix resume gaps without paid tools—a full-stack AI mock interview platform and ATS scanner with Google OAuth, guest quotas, and Supabase tracking.',
+    bannerClass: 'chip-sky',
+    tech: ['React', 'TypeScript', 'Vite', 'Node.js', 'Google Gemini API', 'Google OAuth', 'Supabase'],
     github: 'https://github.com/yash11-web/PrepLabAI.git',
     demo: 'https://preplabai.onrender.com',
     highlights: [
-      'Built an ATS resume scanner with structured JSON scoring and actionable improvement feedback.',
-      'Implemented voice-enabled mock interviews (Speech-to-Text & Text-to-Speech).',
-      'Engineered multi-model Gemini routing, and cost-efficient deployment on Render.'
+      'Created to make realistic voice-enabled interview prep and instant ATS feedback accessible without a login wall.',
+      'Implemented Google OAuth with backend JWT verification and tiered guest quotas (3 scans, 2 interviews).',
+      'Wired multi-model Gemini routing and Supabase event logging with secure server-side API keys on Render.'
     ]
   },
   {
